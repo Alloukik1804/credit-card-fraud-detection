@@ -6,9 +6,6 @@ import pandas as pd
 # Load model
 model = joblib.load("fraud_model.pkl")
 
-# Load dataset
-df = pd.read_csv("creditcard.csv")
-
 st.title("💳 Credit Card Fraud Detection")
 
 st.write("Choose an option below:")
